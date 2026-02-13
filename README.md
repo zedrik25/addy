@@ -147,7 +147,7 @@ for (let i = 0; i < 20; i++) {
 <script>
 /* Questions + matching pictures */
 const data = [
-    { text: "💘 Will you be my Valentine?", img: "valentine/images/hi.jpeg" },
+    { text: "💘 Will you be my Valentine?", img: "hi.jpeg" },
     { text: "🥺 Are you really sure?", img: "images/hello.jpeg" },
     { text: "🌸 Can I be your favorite person?", img: "images/hihi.JPG" },
     { text: "🍓 Will you go on cute dates with me?", img: "images/huhu.PNG" },
